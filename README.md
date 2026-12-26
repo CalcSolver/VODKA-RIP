@@ -24,7 +24,7 @@
 - [Build from source](#build-from-source)
 - [Tags & topics](#tags--topics)
 - [Original VODKA README](#original-vodka-readme)
-
+- [Screenshots] (#screenshots)
 ## Community & support
 
 - Chat, help and news: [VODKA on Fluxer](https://fluxer.gg/KWtkSeP9)
@@ -56,6 +56,12 @@ If a PlayStation controller does not respond, install **SDL3** under **System â†
 
 If the mouse pointer stays visible while you use a controller, try setting `LARP_HIDE_PAD_CURSOR=1`. You can also edit `bindings.ini` during play. The game reloads saved changes automatically.
 
+## Screenshots
+
+- ![VODKA Setup](screenshots/VODKA-SETUP-IMAGE.png)
+- ![In-game Overlay](screenshots/f9-overlay.png)
+- ![Mods Folder](screenshots/mods-folder.png)
+  
 ### GUI launcher
 
 Keep `vodka-launcher.exe` beside `vodka.exe`. The redesigned single-window launcher opens with H5 branding and the Dawn startup splash.
